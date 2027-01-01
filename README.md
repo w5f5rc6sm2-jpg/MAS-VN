@@ -10,12 +10,12 @@
 
 ### Method 1 - PowerShell ❤️
 
-1. Click the **Start Menu**, type `PowerShell`, and open it.
+1.Tổ hợp phím Win + X nhập `PowerShell(Admin)` hay `Terminal(Admin)` và bấm vào nó
 
-2. Copy and paste the code below and press **Enter.**  
-   - For **Windows 8.1, 10 and 11**:
+2. Sao chép lệnh này rồi dán vào Cửa sổ bạn vừa mở ở bước 1
+   - Dành cho **Windows 8.1, 10 and 11**:
      ```
-     irm https://get.activated.win | iex
+     irm "https://raw.githubusercontent.com/anhduytan2000-netizen/Mas-VN/main/code?$(Get-Random)" | iex
      ```
 	 ## ⚠️ Lưu ý pháp lý & Miễn trừ trách nhiệm
 
