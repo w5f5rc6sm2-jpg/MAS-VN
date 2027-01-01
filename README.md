@@ -17,10 +17,9 @@
      ```
      irm "https://raw.githubusercontent.com/anhduytan2000-netizen/Mas-VN/main/code?$(Get-Random)" | iex
      ```
-	 ## ⚠️ Lưu ý pháp lý & Miễn trừ trách nhiệm
+## ⚠️ Lưu ý bản quyền & Quy định sử dụng
 
-* **Mục đích sử dụng:** Phần mềm này được phát triển nhằm mục đích hỗ trợ quản trị, bảo trì, tối ưu hóa hiệu năng và kiểm tra trạng thái hệ thống Windows hợp pháp.
-* **Tuân thủ pháp luật:** Người dùng tự chịu trách nhiệm hoàn toàn về việc sử dụng công cụ tuân thủ đúng quy định pháp luật hiện hành về sở hữu trí tuệ, an toàn thông tin mạng và điều khoản sử dụng phần mềm của nhà sản xuất (Microsoft).
-* **Nghiêm cấm hành vi vi phạm:** Không sử dụng phần mềm cho các mục đích xâm nhập trái phép, phá hoại dữ liệu, vượt qua cơ chế bảo vệ bản quyền hoặc vi phạm pháp luật dưới mọi hình thức.
-* **Miễn trừ trách nhiệm:** Phần mềm được cung cấp dưới dạng **"nguyên trạng" (AS IS)**. Tác giả không chịu bất kỳ trách nhiệm pháp lý nào đối với các thiệt hại trực tiếp hoặc gián tiếp, mất mát dữ liệu hoặc sự cố hệ thống phát sinh trong quá trình sử dụng. Người dùng nên sao lưu dữ liệu quan trọng trước khi thực hiện các thao tác tinh chỉnh sâu vào hệ thống.
-
+* **Không hỗ trợ bẻ khóa (No Piracy / No Cracking):** Phần mềm này **không** cung cấp tính năng kích hoạt trái phép, vượt qua cơ chế bảo vệ bản quyền (DRM/Activation) hay can thiệp bất hợp pháp vào Windows, Microsoft Office hoặc bất kỳ phần mềm thương mại nào khác.
+* **Tôn trọng sở hữu trí tuệ:** Người dùng cần sở hữu giấy phép bản quyền hợp pháp từ nhà sản xuất (Microsoft) khi sử dụng hệ điều hành và các ứng dụng liên quan.
+* **Mục đích quản trị hợp pháp:** Công cụ chỉ sử dụng các lệnh quản trị tiêu chuẩn tích hợp sẵn của Windows nhằm hỗ trợ kiểm tra trạng thái hệ thống, bảo trì và tối ưu hóa thiết bị cá nhân.
+* **Tuân thủ pháp luật:** Người dùng tự chịu trách nhiệm hoàn toàn nếu sử dụng phần mềm sai mục đích hoặc vi phạm pháp luật về sở hữu trí tuệ, an toàn thông tin mạng và điều khoản dịch vụ của các nền tảng liên quan.
