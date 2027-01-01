@@ -2,13 +2,13 @@
 
 <h1 align="center"> MAS-VN</h1>
 
-<p align="center">Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.</p>
+<p align="center">MÃ nguồn mở Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS kích hoạt bản dùng thử 180 ngày
 
 <hr>
   
 ## Làm thế nào để kích hoạt Windows / Office / Các bản cập nhật bảo mật mở rộng (ESU)?
 
-### Method 1 - PowerShell ❤️
+###  PowerShell ❤️
 
 1.Tổ hợp phím Win + X nhập `PowerShell(Admin)` hay `Terminal(Admin)` và bấm vào nó
 
