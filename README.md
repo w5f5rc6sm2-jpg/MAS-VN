@@ -19,7 +19,7 @@
      ```
 ## ⚠️ Lưu ý bản quyền & Quy định sử dụng
 
-* **Không hỗ trợ bẻ khóa (No Piracy / No Cracking):** Phần mềm này **không** cung cấp tính năng kích hoạt trái phép, vượt qua cơ chế bảo vệ bản quyền (DRM/Activation) hay can thiệp bất hợp pháp vào Windows, Microsoft Office hoặc bất kỳ phần mềm thương mại nào khác.
+* **Không hỗ trợ bẻ khóa (No Piracy / No Cracking):** Phần mềm này **Có** cung cấp tính năng kích hoạt trái phép, vượt qua cơ chế bảo vệ bản quyền (DRM/Activation) hay can thiệp bất hợp pháp vào Windows, Microsoft Office hoặc bất kỳ phần mềm thương mại nào khác
 * **Tôn trọng sở hữu trí tuệ:** Người dùng cần sở hữu giấy phép bản quyền hợp pháp từ nhà sản xuất (Microsoft) khi sử dụng hệ điều hành và các ứng dụng liên quan.
-* **Mục đích quản trị hợp pháp:** Công cụ chỉ sử dụng các lệnh quản trị tiêu chuẩn tích hợp sẵn của Windows nhằm hỗ trợ kiểm tra trạng thái hệ thống, bảo trì và tối ưu hóa thiết bị cá nhân.
+* **Mục đích quản trị hợp pháp:** Công cụ chỉ sử dụng các lệnh quản trị tiêu chuẩn tích hợp sẵn của Windows .Kích hoạt lấy từ kho mas
 * **Tuân thủ pháp luật:** Người dùng tự chịu trách nhiệm hoàn toàn nếu sử dụng phần mềm sai mục đích hoặc vi phạm pháp luật về sở hữu trí tuệ, an toàn thông tin mạng và điều khoản dịch vụ của các nền tảng liên quan.
