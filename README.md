@@ -8,7 +8,7 @@
   
 ## Làm thế nào để kích hoạt Windows / Office / Các bản cập nhật bảo mật mở rộng (ESU)?
 
-###  PowerShell ❤️
+###  PowerShell và Terminal ❤️
 
 1.Tổ hợp phím Win + X nhập `PowerShell(Admin)` hay `Terminal(Admin)` và bấm vào nó
 
